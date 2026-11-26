@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+:root {
+  --maroon-deep: #4A0B16;
+  --maroon-royal: #6E1622;
+  --maroon-silk: #87202B;
+  --gold-antique: #B8872B;
+  --gold-champagne: #DFC078;
+  --gold-pale: #F5E6C4;
+  --ivory-canvas: #FAF5EB;
+  --ivory-parchment: #F3EAD9;
+  --ivory-warm: #E9DEC9;
+  --emerald-accent: #1E4E34;
+  --ink-primary: #2A1518;
+  --ink-muted: #5F4649;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Noto Serif Kannada', 'Cormorant Garamond', Georgia, serif;
+  background-color: var(--ivory-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-kannada-serif {
+  font-family: 'Noto Serif Kannada', serif;
+  line-height: 1.75;
+}
+
+.font-kannada-sans {
+  font-family: 'Noto Sans Kannada', sans-serif;
+  line-height: 1.65;
+}
+
+.font-display-en {
+  font-family: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-editorial-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle handmade archival paper texture */
+.paper-grain {
+  background-color: var(--ivory-canvas);
+  background-image:
+    radial-gradient(ellipse at top, rgba(223, 192, 120, 0.14), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(110, 22, 34, 0.05), transparent 60%);
+}
+
+/* Royal Kanchipuram Theatrical Silk Curtain Fabric — realistic folded pleats & luminous crimson sheen */
+.silk-curtain-left {
+  background-color: #6B0812;
+  background-image:
+    /* Dramatic theater vignette: dark moody outer edge, warm illuminated crimson center */
+    linear-gradient(
+      90deg,
+      rgba(12, 1, 3, 0.94) 0%,
+      rgba(26, 2, 5, 0.72) 28%,
+      rgba(110, 10, 18, 0.25) 68%,
+      rgba(210, 32, 32, 0.22) 94%,
+      rgba(255, 195, 110, 0.14) 100%
+    ),
+    /* Deep organic vertical silk pleats & specular folds */
+    repeating-linear-gradient(
+      90deg,
+      rgba(20, 2, 4, 0.68) 0px,
+      rgba(182, 24, 28, 0.42) 16px,
+      rgba(72, 6, 12, 0.62) 32px,
+      rgba(218, 34, 34, 0.46) 48px,
+      rgba(34, 3, 7, 0.72) 66px,
+      rgba(195, 28, 32, 0.38) 84px,
+      rgba(52, 5, 10, 0.65) 102px
+    ),
+    /* Base deep crimson-maroon silk body */
+    linear-gradient(180deg, #4B040B 0%, #9E121B 24%, #820D17 65%, #3B0309 100%);
+  will-change: transform;
+}
+
+.silk-curtain-right {
+  background-color: #6B0812;
+  background-image:
+    /* Dramatic theater vignette: warm illuminated crimson center, dark moody outer edge */
+    linear-gradient(
+      270deg,
+      rgba(12, 1, 3, 0.94) 0%,
+      rgba(26, 2, 5, 0.72) 28%,
+      rgba(110, 10, 18, 0.25) 68%,
+      rgba(210, 32, 32, 0.22) 94%,
+      rgba(255, 195, 110, 0.14) 100%
+    ),
+    /* Deep organic vertical silk pleats & specular folds */
+    repeating-linear-gradient(
+      270deg,
+      rgba(20, 2, 4, 0.68) 0px,
+      rgba(182, 24, 28, 0.42) 16px,
+      rgba(72, 6, 12, 0.62) 32px,
+      rgba(218, 34, 34, 0.46) 48px,
+      rgba(34, 3, 7, 0.72) 66px,
+      rgba(195, 28, 32, 0.38) 84px,
+      rgba(52, 5, 10, 0.65) 102px
+    ),
+    /* Base deep crimson-maroon silk body */
+    linear-gradient(180deg, #4B040B 0%, #9E121B 24%, #820D17 65%, #3B0309 100%);
+  will-change: transform;
+}
+
+/* Subtle zari woven diamond pattern inside silk */
+.silk-brocade-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='44' height='44' viewBox='0 0 44 44' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23DFC078' stroke-opacity='0.09' stroke-width='0.75'%3E%3Cpath d='M22 2 L42 22 L22 42 L2 22 Z'/%3E%3Ccircle cx='22' cy='22' r='3.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 44px 44px;
+}
+
+/* Antique Zari Embroidery Strip along the curtain center edges */
+.zari-hem-vertical {
+  background-image:
+    linear-gradient(
+      90deg,
+      #8A611C 0%,
+      #E8CD82 22%,
+      #FFF1C2 48%,
+      #C9973B 74%,
+      #785214 100%
+    );
+  box-shadow: 0 0 18px rgba(223, 192, 120, 0.35);
+}
+
+/* Antique Gold Metallic Text */
+.gold-shimmer-text {
+  background: linear-gradient(120deg, #C7973C 0%, #F4E0A8 38%, #D6A84E 65%, #F7E8BD 85%, #B8862D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luxury Heirloom Card Double-Line Border */
+.royal-card-frame {
+  position: relative;
+  border: 1px solid rgba(184, 135, 43, 0.42);
+  box-shadow: 0 14px 42px -18px rgba(74, 11, 22, 0.14);
+}
+
+.royal-card-frame::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(184, 135, 43, 0.24);
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* Gentle Brass Lamp Flame Flicker */
+@keyframes flameGlow {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+    opacity: 0.94;
+  }
+  50% {
+    transform: scale(1.06, 1.1) translateY(-1px);
+    opacity: 1;
+  }
+}
+
+.animate-flame {
+  transform-origin: center bottom;
+  animation: flameGlow 2.8s ease-in-out infinite;
+}
+
+/* Subtle Golden Particle Drift on Curtain Reveal */
+@keyframes goldParticleRise {
+  0% {
+    transform: translate3d(0, 20px, 0) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(var(--dx, 14px), -140px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-gold-particle {
+  animation: goldParticleRise var(--dur, 2.4s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Floating Flower Petals (compositor-only transforms) */
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -8vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(var(--sway, 42px), 108vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.animate-petal {
+  animation: petalFall var(--petal-dur, 18s) linear infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-flame,
+  .animate-gold-particle,
+  .animate-petal {
+    animation: none !important;
+  }
+}
+
